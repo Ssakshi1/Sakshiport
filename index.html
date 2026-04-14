@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sakshi Tiwari | Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+    body {
+      background: #0f172a;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    /* Scroll Bar */
+    #progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 5px;
+      background: linear-gradient(90deg, #6366f1, #ec4899);
+      width: 0%;
+      z-index: 999;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 50px;
+      position: sticky;
+      top: 0;
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(10px);
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+
+    section { padding: 80px 50px; }
+
+    .hero {
+      text-align: center;
+      padding-top: 100px;
+      
+    }
+
+    .hero h1 { font-size: 3rem; }
+    .gradient { background: linear-gradient(90deg,#6366f1,#ec4899); -webkit-background-clip: text; color: transparent; }
+
+    .btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      background: linear-gradient(90deg,#6366f1,#ec4899);
+      color: white;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      padding: 20px;
+      border-radius: 15px;
+      margin: 15px;
+      backdrop-filter: blur(10px);
+      transition: 0.3s;
+    }
+
+    .card:hover { transform: translateY(-10px); }
+
+    .grid { display: flex; flex-wrap: wrap; justify-content: center; }
+    .profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 3px solid #6366f1;
+  box-shadow: 0 0 25px rgba(99,102,241,0.5);
+  transition: 0.3s;
+}
+
+.profile-pic:hover {
+  transform: scale(1.1);
+}
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 10px;
+      border: none;
+    }
+
+    @media(max-width:768px){
+      header{flex-direction:column; text-align:center;}
+    }
+  </style>
+</head>
+<body>
+
+<div id="progress"></div>
+
+<header>
+  <h2>Sakshi</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Hello, I'm <span class="gradient">Sakshi Tiwari</span></h1>
+  <img src="Sak P.jpeg" alt="Sakshi" class="profile-pic">
+  <h2 id="typing"></h2>
+  <p>Aspiring Software Developer | AI Enthusiast  |machine learning enthusiast</p>
+  <button class="btn" onclick="scrollToSection('projects')">View Projects</button>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I’m Sakshi — a curious mind in tech, crafting digital experiences through code. With a passion for AI and web development, I transform ideas into interactive and meaningful solutions. Constantly learning, building, and evolving — one project at a time..</p>
+
+  
+  <h3>Skills</h3>
+  <div class="grid">
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JavaScript</div>
+    <div class="card">Node.js</div>
+    <div class="card">Python</div>
+    <div class="card">SQL</div>
+    <div class="card">Git</div>
+    <div class="card">Machine Learning</div>
+    <div class="card">MongoDB</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Weather App</h3>
+      <p>Real-time weather app using API.</p>
+      <a href="https://github.com/Ssakshi1/weather-app" target="_blank">View</a>
+    </div>
+
+    <div class="card">
+      <h3>AI Plant Growth Predictor</h3>
+      <p>Predicts plant growth using AI.</p>
+    </div>
+
+    <div class="card">
+      <h3>House Price Predictor</h3>
+      <p>Machine learning model to predict house prices.</p>
+    </div>
+
+    <div class="card">
+      <h3>MERN Blog</h3>
+      <p>Full stack blogging website.</p>
+      <a href="https://github.com/Ssakshi1/blog-mern-" target="_blank">View</a>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Testimonials</h2>
+  <div class="grid">
+    <div class="card">"Great project work!"</div>
+    <div class="card">"Excellent AI skills"</div>
+  </div>
+</section>
+
+<section>
+  <h2>Resume</h2>
+  <a href="#" class="btn">Download Resume</a>
+</section>
+
+<section id="connect">
+  <h2>Connect With Me</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>📧 Gmail</h3>
+      <p>
+        <a href="mailto:sakshitiwari638660@gmail.com">
+          Send Email
+        </a>
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>💼 LinkedIn</h3>
+      <p>
+        <a href="https://www.linkedin.com/in/your-linkedin" target="_blank">
+          Visit Profile
+        </a>
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>💻 GitHub</h3>
+      <p>
+        <a href="https://github.com/Ssakshi1" target="_blank">
+          View Projects
+        </a>
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: sakshitiwari638660@gmail.com</p>
+
+  <form>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea placeholder="Message"></textarea>
+    <button class="btn">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Sakshi Tiwari</p>
+</footer>
+
+<script>
+  function scrollToSection(id){
+    document.getElementById(id).scrollIntoView({behavior:'smooth'});
+  }
+
+  // typing effect
+  const text = ["Frontend Developer","AI Enthusiast","Machine Learning Enthusiast"];
+  let i=0,j=0,current='',isDeleting=false;
+
+  function type(){
+    current = text[i];
+    document.getElementById('typing').innerText = current.substring(0,j);
+
+    if(!isDeleting && j<current.length){ j++; setTimeout(type,100); }
+    else if(isDeleting && j>0){ j--; setTimeout(type,50); }
+    else{
+      isDeleting = !isDeleting;
+      if(!isDeleting) i = (i+1)%text.length;
+      setTimeout(type,1000);
+    }
+  }
+  type();
+
+  // scroll progress
+  window.onscroll = () => {
+    let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+    let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    document.getElementById("progress").style.width = (winScroll/height)*100 + "%";
+  };
+</script>
+
+</body>
+</html>
